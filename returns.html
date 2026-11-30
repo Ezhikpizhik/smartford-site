@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Return Policy – Smartford</title>
+  <meta name="description" content="Smartford's return and refund policy. Returns accepted within 30 days of purchase." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="canonical" href="https://www.smartford.org/returns.html" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --white:      #FFFFFF;
+      --bg-cream:   #FEFCF8;
+      --blue:       #3668C4;
+      --navy:       #334155;
+      --slate:      #475569;
+      --border:     #E2E8F0;
+      --r-red:    #E83222;
+      --r-orange: #F5821E;
+      --r-yellow: #F9D422;
+      --r-green:  #3DAA6A;
+      --r-teal:   #2ABAB4;
+      --r-blue:   #3668C4;
+      --r-purple: #7B52A8;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--bg-cream);
+      color: var(--navy);
+      line-height: 1.7;
+    }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; line-height: 1.2; }
+
+    .rainbow-bar {
+      height: 5px;
+      background: linear-gradient(90deg,
+        var(--r-red), var(--r-orange), var(--r-yellow),
+        var(--r-green), var(--r-teal), var(--r-blue), var(--r-purple));
+    }
+
+    /* NAV */
+    nav {
+      background-color: rgba(235,248,247,0.97);
+      background-image:
+        radial-gradient(circle, rgba(42,186,180,0.13) 1.5px, transparent 1.5px),
+        radial-gradient(circle, rgba(123,82,168,0.07) 1px, transparent 1px);
+      background-size: 28px 28px, 14px 14px;
+      background-position: 0 0, 7px 7px;
+      height: 96px;
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid rgba(42,186,180,0.15);
+    }
+    .nav-inner {
+      width: 100%; max-width: 1160px; margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center; padding: 0 6%;
+    }
+    .nav-logo img { height: 44px; width: auto; display: block; }
+    .nav-links { display: flex; gap: 2.5rem; align-items: center; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--navy); font-weight: 700; font-size: 0.95rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--blue); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 1rem 2.2rem; border-radius: 50px; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 0.95rem; text-decoration: none; transition: all 0.3s; border: none; cursor: pointer; }
+    .btn-primary { background: var(--r-teal); color: #fff !important; box-shadow: 0 8px 24px rgba(42,186,180,.25); }
+    .btn-primary:hover { transform: translateY(-3px); }
+    .btn-sm { padding: 0.6rem 1.4rem; font-size: 0.88rem; }
+    @media (max-width: 600px) {
+      nav { height: auto; padding: 0.75rem 0; }
+      .nav-inner { flex-direction: column; gap: 0.75rem; }
+      .nav-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; justify-content: center; }
+    }
+
+    /* PAGE */
+    .page-wrap {
+      max-width: 760px;
+      margin: 60px auto;
+      padding: 0 6%;
+    }
+
+    .page-wrap h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      color: var(--blue);
+      margin-bottom: 0.4rem;
+    }
+
+    .last-updated {
+      color: #94A3B8;
+      font-size: 0.88rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .policy-section {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 2rem 2.5rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid var(--border);
+    }
+
+    .policy-section h2 {
+      font-family: 'Nunito', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--r-teal);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.75rem;
+    }
+
+    .policy-section p {
+      color: var(--slate);
+      font-size: 1rem;
+      margin-bottom: 0.6rem;
+    }
+    .policy-section p:last-child { margin-bottom: 0; }
+
+    .contact-box {
+      background: linear-gradient(135deg, rgba(42,186,180,0.08), rgba(54,104,196,0.06));
+      border: 1px solid rgba(42,186,180,0.25);
+      border-radius: 20px;
+      padding: 2rem 2.5rem;
+      margin-top: 2rem;
+      text-align: center;
+    }
+    .contact-box p { color: var(--slate); margin-bottom: 0.5rem; }
+    .contact-box a { color: var(--r-teal); font-weight: 700; text-decoration: none; }
+    .contact-box a:hover { text-decoration: underline; }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #94A3B8;
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      margin-top: 4rem;
+    }
+    footer a { color: var(--r-teal); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<div class="rainbow-bar"></div>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <a href="index.html">
+        <img src="smartford-logo.png" alt="Smartford" onerror="this.outerHTML='<span style=\'font-family:Playfair Display,serif;font-weight:900;font-size:1.5rem;color:#0F172A\'>Smartford</span>';" />
+      </a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="games.html">Games</a></li>
+      <li><a href="books.html">Books</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="shop.html" class="btn btn-primary btn-sm">Shop Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-wrap">
+
+  <h1>Return Policy</h1>
+  <p class="last-updated">Last updated: November 2026</p>
+
+  <div class="policy-section">
+    <h2>Return Window</h2>
+    <p>We accept returns within <strong>30 days</strong> of the original purchase date, for both defective and non-defective items.</p>
+    <p>Items must be in their original condition and packaging.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>How to Start a Return</h2>
+    <p>Email us at <a href="mailto:smartford.kids@gmail.com" style="color:var(--r-teal);font-weight:700;">smartford.kids@gmail.com</a> with your order number and reason for return. We'll reply within 2 business days with return instructions.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>Return Method</h2>
+    <p>Returns are processed by mail. The customer is responsible for return shipping costs, unless the item arrived damaged or defective.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>Refunds</h2>
+    <p>Once we receive and inspect the returned item, we'll process your refund within <strong>5–7 business days</strong>. Refunds are issued to the original payment method.</p>
+    <p>Original shipping costs are non-refundable.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>Damaged or Defective Items</h2>
+    <p>If your item arrived damaged or defective, please email us within 30 days of receipt with a photo of the damage. We'll send a replacement or issue a full refund at no cost to you.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>Exchanges</h2>
+    <p>We do not offer direct exchanges at this time. If you'd like a different item, please return your original purchase and place a new order.</p>
+  </div>
+
+  <div class="contact-box">
+    <p>Questions about a return?</p>
+    <p><a href="mailto:smartford.kids@gmail.com">smartford.kids@gmail.com</a></p>
+  </div>
+
+</div>
+
+<div class="rainbow-bar"></div>
+
+<footer>
+  <p><a href="index.html">← Back to Smartford.org</a></p>
+</footer>
+
+</body>
+</html>
